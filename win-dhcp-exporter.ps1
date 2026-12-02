@@ -1,6 +1,10 @@
 # ==============================================================================
 # Windows DHCP Full Export – Version 1
 # ==============================================================================
+# 📝 Note: Developed with AI assistance for efficient data parsing and 
+# structured output. Reviewed and validated.
+# ==============================================================================
+
 
 # -----------------------------
 # 0. Load Module
