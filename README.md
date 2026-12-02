@@ -16,7 +16,7 @@ The output is structured into two CSV files, optimized for import into Excel, Po
 
 ## 🚀 Requirements
 
-- **OS**: Windows Server (2012 R2+) or Windows 10/11.
+- **OS**: Windows Server 2022 and later.
 - **Module**: `DhcpServer` PowerShell module must be installed.
 - **Permissions**: The script must be run as **Administrator** on the DHCP server or with sufficient rights to query the DHCP service remotely.
 
